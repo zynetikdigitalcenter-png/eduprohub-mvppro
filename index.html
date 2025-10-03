@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVP Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mon Application MVP</h1>
+    <nav>
+      <button onclick="showPage('home')">Accueil</button>
+      <button onclick="showPage('revision')">Révision IA</button>
+      <button onclick="showPage('cv')">Création de CV</button>
+      <button onclick="showPage('marketplace')">Marketplace</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <h2>Bienvenue</h2>
+      <p>Choisissez un service ci-dessus.</p>
+    </section>
+
+    <section id="revision" class="page">
+      <h2>Révision IA</h2>
+      <p>Exemple simplifié : un quiz automatisé ou aide à la révision.</p>
+      <button onclick="goBack()">Retour</button>
+    </section>
+
+    <section id="cv" class="page">
+      <h2>Création de CV</h2>
+      <p>Zone simplifiée pour créer et télécharger un CV.</p>
+      <button onclick="goBack()">Retour</button>
+    </section>
+
+    <section id="marketplace" class="page">
+      <h2>Marketplace</h2>
+      <p>Achetez et vendez des services ici.</p>
+      <button onclick="goBack()">Retour</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mon MVP</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
